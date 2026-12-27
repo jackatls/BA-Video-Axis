@@ -2,11 +2,15 @@
 
 从战斗视频整理出牌轴，逐张校对，再用悬浮音符跟着打。
 
-[下载 Android 版 3.0.0](https://github.com/jackatls/BA-Video-Axis/releases/download/v3.0.0/BA-Axis-3.0.0-arm64.apk) · [查看发布说明](https://github.com/jackatls/BA-Video-Axis/releases/tag/v3.0.0) · [查找玩家分享的音符轴](https://ba-axis-notes.pasionjingzhun.chatgpt.site/)
+[下载 Android 版 3.0.10](https://github.com/jackatls/BA-Video-Axis/releases/download/v3.0.10/BA-Axis-3.0.10-arm64.apk) · [查看发布说明](https://github.com/jackatls/BA-Video-Axis/releases/tag/v3.0.10) · [查找玩家分享的音符轴](https://ba-axis-notes.pasionjingzhun.chatgpt.site/)
+
+[Windows x64 便携版](https://github.com/jackatls/BA-Video-Axis/releases/download/v3.0.10/BA-Video-to-Text-Windows-x64-3.0.10-Portable.zip) · [实操教程（6 分 50 秒）](https://github.com/jackatls/BA-Video-Axis/releases/download/v3.0.10/BA-Axis-3.0-Guide.mp4) · [本版文件目录和校验](releases/v3.0.10.md)
 
 ## 安装和更新
 
-下载 `BA-Axis-3.0.0-arm64.apk`，在支持 ARM64 的 Android 设备上点开安装。已有同一签名版本的用户可以直接覆盖。遇到签名冲突时先保留原应用和数据。
+Windows 请解压到新文件夹，双击 `BA-Video-to-Text.exe`，运行需要 WebView2。Windows 包未作代码签名。YouTube 登录扩展可在软件内按需安装。
+
+下载 `BA-Axis-3.0.10-arm64.apk`，在支持 ARM64 的 Android 设备上点开安装。已有同一签名版本的用户可以直接覆盖。遇到签名冲突时先保留原应用和数据。
 
 第一次使用带更新功能的版本需要手动安装。之后可以在首页点「更新」查看公告、手动检查、查看 APK 下载量和下载安装包。应用冷启动时检查一次，同一新版本只提醒一次。确认下载后才取安装包，最后由你确认安装。
 
@@ -20,6 +24,6 @@
 
 ## 文件校验
 
-3.0.0 的 SHA-256 为 `14226ec566ab17c0f658ecdce267d4d67dc173740cec0e2926d846be8cfcc531`。发布页附独立校验文件和应用读取的签名版更新说明。
+3.0.10 的 SHA-256 为 `dbb740c2095faa8619a137c6537ae9b7fcc21318529873f5a809536b56eb7db5`。发布页附独立校验文件和应用读取的签名版更新说明。
 
-本仓库仅用于发布安装包、公告和校验文件。
+本仓库发布双端软件包、教程、公开示例、公告和校验文件。
